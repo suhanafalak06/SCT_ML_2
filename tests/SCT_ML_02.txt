@@ -1,0 +1,15 @@
+SCT_KMeans_Task02/
+├── README.md              # Usage instructions
+├── requirements.txt       # Dependencies
+├── src/
+│   ├── __init__.py
+│   └── cluster.py         # Core clustering logic
+├── scripts/
+│   └── run_clustering.py  # CLI interface
+├── data/
+│   └── mall_customers.csv # Sample dataset
+├── tests/
+│   └── test_cluster.py    # Unit tests
+└── results/
+    ├── clusters.png       # Your cluster visualization
+    └── demo_clusters.png  # Demo output
